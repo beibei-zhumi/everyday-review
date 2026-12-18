@@ -1,0 +1,98 @@
+[
+  {
+    "id": "resonance-1788156495-军工",
+    "title": "🔥 板块共振：军工",
+    "subtitle": "麒麟信安 +3.31% / 伟隆股份 +7.64%",
+    "time": "14:08:15",
+    "eventTimestamp": 1788156495,
+    "tone": "red",
+    "eventTypeLabel": "共振爆发",
+    "valueText": "+0.77%",
+    "sector": "军工",
+    "count": 3,
+    "stocks": [
+      {
+        "name": "麒麟信安",
+        "symbol": "688152.SS",
+        "pct": "+3.31%"
+      },
+      {
+        "name": "伟隆股份",
+        "symbol": "002871.SZ",
+        "pct": "+7.64%"
+      }
+    ]
+  },
+  {
+    "id": "resonance-1788154933-大农业",
+    "title": "🔥 板块共振：大农业",
+    "subtitle": "敦煌种业 +9.99% / 泸天化 +7.34%",
+    "time": "13:42:13",
+    "eventTimestamp": 1788154933,
+    "tone": "green",
+    "eventTypeLabel": "共振爆发",
+    "valueText": "-0.27%",
+    "sector": "大农业",
+    "count": 3,
+    "stocks": [
+      {
+        "name": "敦煌种业",
+        "symbol": "600354.SS",
+        "pct": "+9.99%"
+      },
+      {
+        "name": "泸天化",
+        "symbol": "000912.SZ",
+        "pct": "+7.34%"
+      }
+    ]
+  },
+  {
+    "id": "resonance-1788155136-IP经济/谷子经济",
+    "title": "🔥 板块共振：IP经济/谷子经济",
+    "subtitle": "莱绅通灵 -9.81% / 安奈儿 +9.26%",
+    "time": "13:45:36",
+    "eventTimestamp": 1788155136,
+    "tone": "red",
+    "eventTypeLabel": "共振爆发",
+    "valueText": "+2.72%",
+    "sector": "IP经济/谷子经济",
+    "count": 3,
+    "stocks": [
+      {
+        "name": "莱绅通灵",
+        "symbol": "603900.SS",
+        "pct": "-9.81%"
+      },
+      {
+        "name": "安奈儿",
+        "symbol": "002875.SZ",
+        "pct": "+9.26%"
+      }
+    ]
+  },
+  {
+    "id": "resonance-1788155210-华为产业链",
+    "title": "🔥 板块共振：华为产业链",
+    "subtitle": "数码视讯 +4.61% / 星网锐捷 +6.57%",
+    "time": "13:46:50",
+    "eventTimestamp": 1788155210,
+    "tone": "red",
+    "eventTypeLabel": "共振爆发",
+    "valueText": "+1.35%",
+    "sector": "华为产业链",
+    "count": 3,
+    "stocks": [
+      {
+        "name": "数码视讯",
+        "symbol": "300079.SZ",
+        "pct": "+4.61%"
+      },
+      {
+        "name": "星网锐捷",
+        "symbol": "002396.SZ",
+        "pct": "+6.57%"
+      }
+    ]
+  }
+]
